@@ -25,3 +25,7 @@ IMPORTANT DEMO LIMITATIONS
 - Before a real client launch, replace sample information, verify every claim, and connect an approved form handler/CRM.
 - Fonts and photography load from external services and require an internet connection.
 - No real licenses, certifications, guarantees, testimonials or customer results are claimed.
+
+
+COMMERCIAL DEMO NOTICE
+AERON HVAC is a fictional demonstration brand, not an operating HVAC contractor. Contact details are sample data. The request form does not transmit or store submissions. The footer includes a discreet attribution to the independent web studio that created this demonstration.
